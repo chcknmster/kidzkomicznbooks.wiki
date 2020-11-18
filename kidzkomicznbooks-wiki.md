@@ -7,5 +7,5 @@
                                                      3. Have fun with everyone!
      
      These are the only rules we have since everyone needs a chance in life and the digital world. We will not answer age, grade, or any personal questions. Only questions about the site please. We are friends in real life, the digital world, and anywhere else.
-We also have YouTube channel tutorials on chcknmster's channel for everyone! (pls don't watch the other videos on the channel that show faces [>.<]) Thank you for reading the first page of our wiki! Please ask questions and watch our gaming videos on chckndrgnmster playz, raven wolf boi, and Pepper Kuno! Here is a link to something special for GitHub!
+We also have YouTube channel tutorials on chcknmster's channel for everyone! (pls don't watch the other videos on the channel that show faces [>.<]) Thank you for reading the first page of our wiki! Please ask questions and watch our gaming videos on chckndrgnmster playz, raven wolf boi, and Pepper Kuno! Here is a link to something special for GitHub! https://musiclab.chromeexperiments.com/Song-Maker/song/4973757272686592
 
